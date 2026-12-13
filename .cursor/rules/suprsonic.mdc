@@ -1,0 +1,14 @@
+---
+description: Use Suprsonic MCP tools for live web search, Markdown scraping, screenshots, site intel, email verification, transcription, and TTS on one API key.
+globs:
+alwaysApply: true
+---
+
+# Suprsonic MCP Tool Guidelines
+
+- Use `search` (`mode: "serp"` for fast Google results at $3/1k; `vertical: "maps"` for local places) whenever current web data is needed.
+- Use `scrape` (`mode: "fast"` at $1/1k first, escalate to `standard` for JS SPAs) to read full documentation or competitor pages as clean Markdown.
+- Use `screenshot` to visually inspect deployed routes or competitor landing pages.
+- Use `site-intel` (`$2/1k`) for tech stack, DNS, WHOIS, and security headers.
+- Use `email-verify` (`$6/1k`) and `companies` (`$10/1k`) for B2B enrichment workflows.
+- Use `transcribe` and `tts` for audio/YouTube transcription and spoken MP3/WAV output.

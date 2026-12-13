@@ -1,0 +1,21 @@
+{
+  "mcpServers": {
+    "suprsonic-hosted": {
+      "type": "http",
+      "url": "https://suprsonic.ai/v1/mcp",
+      "headers": {
+        "Authorization": "Bearer ${SUPRSONIC_API_KEY}"
+      }
+    },
+    "suprsonic-local": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "suprsonic-mcp"
+      ],
+      "env": {
+        "SUPRSONIC_API_KEY": "${SUPRSONIC_API_KEY}"
+      }
+    }
+  }
+}

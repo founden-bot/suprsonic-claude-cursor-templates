@@ -1,0 +1,10 @@
+{
+  "name": "suprsonic-claude-cursor-templates",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "verify": "node scripts/verify_mcp.mjs"
+  },
+  "description": "Drop-in Claude Code, Cursor, Windsurf, and Cline MCP templates for Suprsonic"
+}
